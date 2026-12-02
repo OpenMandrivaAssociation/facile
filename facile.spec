@@ -8,10 +8,10 @@
 Summary:	Constraint programming library
 Name:		facile
 Version:	1.1.4
-Release:	9
+Release:	10
 License:	GPLv2+
 Group:		System/Libraries
-Url:		https://facile.recherche.enac.fr/
+Url:		http://facile.recherche.enac.fr/
 # Git repository at
 #Source0:	https://github.com/Emmanuel-PLF/facile/archive/%{version}.tar.gz
 Source0:	https://github.com/Emmanuel-PLF/facile/releases/download/%{version}/facile-%{version}.tbz
